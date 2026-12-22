@@ -1,0 +1,1252 @@
+\documentclass[draft]{agujournal2019}
+\usepackage{url}
+\usepackage{lineno}
+\usepackage{booktabs} 
+\linenumbers
+
+\journalname{Geophysical Research Letters}
+
+\begin{document}
+
+\title{The relation of ENSO with global surface temperature}
+
+\authors{Michael K. Tippett\affil{1} and Emily J. Becker\affil{2}}
+
+\affiliation{1}{Department of Applied Physics and Applied
+  Mathematics, Columbia University, New York, New York}
+\affiliation{2}{University of Miami Rosenstiel School of Marine,
+  Atmospheric, and Earth Science, Miami, Florida}
+
+\correspondingauthor{Michael K. Tippett}{mkt14@columbia.edu}
+
+\begin{keypoints}
+\item The familiar three-month lag between ENSO and global mean temperature emerges from averaging a seasonally varying relation
+\item The seasonally varying relation is phase-locked to the annual cycle, strongest in boreal winter, and mostly limited to the tropics
+\item Delayed tropical warming outside the Pacific sets the timing of the February peak in tropical mean temperature
+\end{keypoints}
+
+\begin{abstract}
+Here we examined the seasonal structure of the El Ni\~no--Southern Oscillation (ENSO)--global surface temperature relation in monthly observations for June 1979--May 2026. Neglecting seasonality, correlations of Ni\~no-3.4 with global mean surface temperature (GMST) and tropical mean surface temperature (TMST) are largest at lags of three and two months, respectively; without detrending, pooled GMST correlations are statistically insignificant. These apparent lags emerge from averaging a seasonally varying, phase-locked relation rather than from a season-independent relation. Month-dependent correlations of Ni\~no-3.4 with GMST and TMST peak in January and February, respectively. The February TMST peak is related to tropical responses outside the Pacific, consistent with atmospheric bridge mechanisms. Zonal-mean ENSO composites show that temperature signals are mostly limited to the tropics, though global composites show notable exceptions over North America, Asia, and Europe. The space--time structure of the ENSO--temperature relation provides a new target for climate model assessment.
+\end{abstract}
+
+\section*{Plain Language Summary}
+El Ni\~no and La Ni\~na are predictable shifts in tropical Pacific Ocean temperatures that affect temperatures around the world. Earlier studies found that global temperature changes on average a few months after the Pacific does, but that average delay hides an important seasonal pattern. On average, global temperatures react most strongly in January, while the tropics peak a month later in February. We also tracked how temperature changes spread beyond the Pacific during El Ni\~no and La Ni\~na events. Changes are mostly limited to the tropics. By February, tropical temperature changes outside the Pacific match those from the tropical Pacific. These results can help to anticipate when and where El Ni\~no and La Ni\~na events will affect global temperatures.
+
+\section{Introduction}
+
+Global surface temperatures are steadily increasing due to the accumulation of greenhouse gases in the atmosphere from human activities. At the same time, natural forcings and internal variability drive year-to-year fluctuations about those warming trends. Among the natural influences on global temperature, El Ni\~no/Southern Oscillation (ENSO) is of particular interest because its substantial contribution to global temperature has long been recognized \cite{Angell1981comparison} and because it is predictable seasons in advance \cite{Heureux:Chapter}. These two properties make ENSO a leading source of skill in physics-based and statistical forecasts of global mean surface temperature \cite<GMST;>[]{Tippett2024trends,Tippett2026enso-gmt}. Thus, a better understanding of the influence of ENSO on global temperature can improve our ability to anticipate short-term global temperature variations and to understand observed variability \cite{Raghuraman20242023,Rantanen2024jump}.
+
+A notable finding in previous studies is the delayed response of global temperatures to ENSO. In an early study, \citeA{Angell1981comparison} compared variations of an equatorial eastern Pacific sea surface temperature (SST) index with atmospheric temperature variations from a 63-station global radiosonde network. That work found that tropical tropospheric temperature (0--16 km average), as well as surface temperature, was maximally correlated with the SST index at about a two-season lag. \citeA{Angell2000tropospheric} used this lagged relation to account for variability in global temperatures due to ENSO and thereby improve estimates of temperature trends. Similarly, \citeA{Lean2008natural} separated forced and natural variability in GMST by fitting GMST in a multiple linear regression that included as predictors an ENSO index lagged by four months, volcanic aerosols, solar irradiance, and anthropogenic forcing. Likewise, \citeA{Foster2011global} fit GMST by a multiple linear regression that included as predictors a standardized ENSO index lagged by two--five months, aerosol optical depth, total solar irradiance, and a linear trend in time. \citeA{Trenberth2002evolution} found that the lag correlation between Ni\~no-3.4 and GMST was largest at three to four months and concluded that delayed surface warming outside the tropical Pacific was due to persistent atmospheric circulation changes forced from the tropical Pacific.
+
+The ``atmospheric bridge'' perspective introduced in the 1990s provides a physical framework for how ENSO-forced circulation changes drive remote SST responses via changes in radiative and heat fluxes \cite<see>[for a review]{Alexander2002atmospheric}. In the atmospheric bridge paradigm, the delayed remote response is due to the rapid (on the order of two weeks) atmospheric adjustment to tropical Pacific SST anomalies followed by the slower integration of the resulting flux anomalies by the ocean mixed layer \cite{Klein1999remote}. The atmospheric bridge responses in the tropics (Indian Ocean, South China Sea, and tropical Atlantic) are especially relevant for GMST because they have the same sign as the tropical Pacific ENSO signal and, thus, contribute constructively to GMST changes.
+
+Although the ENSO--global temperature relation is well established, some issues related to the seasonality of the relation remain to be explored fully. For instance, there is a gap between atmospheric bridge studies that center their analysis on the boreal winter ENSO peak and GMST studies that examine lag correlations with all months pooled. Thus, it remains unclear to what extent the three-to-four-month lag correlation between ENSO and GMST \cite<e.g.,>[]{Trenberth2002evolution, Lean2008natural, Foster2011global} holds throughout the year or is the average of a seasonally varying relation. Similarly, atmospheric bridge studies have left open the question of whether the same mechanisms connecting boreal winter Pacific forcing and remote SST also operate at other times of the year. In addition to the issue of seasonality, the longer, improved observational record may also allow more robust conclusions than were previously possible. However, with a longer data record, accounting for the upward trend in GMST that has been more apparent since the 1980s may be more important than was the case in previous work.
+
+We address some of these gaps here. We computed lag correlations between Ni\~no-3.4 and GMST with all months pooled and examined the impact of detrending. We addressed seasonality in the relation of ENSO with global temperature by computing month-dependent lag correlations. We examined seasonality in the spatial expression of the ENSO--global temperature relation through time-varying zonal mean, tropical mean, and global ENSO composites. Data and methods are described in Section \ref{sec:data-methods}. Results are presented in Section \ref{sec:results}. A summary and conclusions are given in Section \ref{sec:conclusions}.
+
+\section{Data and methods}
+\label{sec:data-methods}
+
+We used monthly data for June 1979--May 2026. The Ni\~no-3.4 index is the average SST in the tropical Pacific box 170\textdegree W--120\textdegree W, 5\textdegree S--5\textdegree N \cite{Barnston1997} and was computed from ERSSTv6 \cite{Huang:ERSST6}. For surface temperature, we used the NOAA global surface temperature version 6.1 \cite<NOAAGlobalTemp;>[]{Huang2022improvements} at 5\textdegree $\times$5\textdegree \ resolution. Tropical mean surface temperature (TMST) was computed as the average over 22.5\textdegree S--22.5\textdegree N. Figure \ref{fig:map-box} shows the tropical regions used here.
+
+Monthly anomalies were computed with respect to the full period. Data were detrended by removing full-period linear trends (all months pooled). The temperature tendency is the change from the previous month. Warm and cool ENSO composites were based on the December--February NOAA Oceanic Ni\~no Index (ONI, version 6) conditions. Warm ENSO years (denoted by the December year) are 1979, 1982, 1986, 1987, 1991, 1994, 1997, 2002, 2004, 2006, 2009, 2014, 2015, 2018, 2019, and 2023. Cool ENSO years are 1983, 1984, 1988, 1995, 1998, 1999, 2000, 2005, 2007, 2008, 2010, 2011, 2017, 2020, 2021, and 2022. Composites span 16 months from June (year 0) before the boreal winter ENSO peak through September of the following year (year +1). For instance, the 1997/98 El Ni\~no event corresponds to the window June 1997 through September 1998.
+
+Lag correlations $C(L)$ were computed as the correlation between $X_t$ and $Y_{t+L}$, where $L$ denotes the lag in months, $L=0, \dots, 16$. Here, $X_t$ and $Y_t$ represent, for example, the Ni\~no-3.4 index and GMST at month $t$. The month-dependent lag correlation $C(M,L)$ is the correlation between $X_t$ and $Y_{t+L}$ computed using only the months $t$ that fall in base calendar month $M$ ($M=1,\ldots,12$), so that each year contributes one $(X_t, Y_{t+L})$ pair. For instance, $C(12,2)$ is the correlation between December Ni\~no-3.4 and GMST in the following February. $C(M,L)$ was plotted as a function of the target calendar month $M+L$.
+
+We assessed the significance of lag correlations using a block bootstrap (12-month June--May blocks; 1000 samples) to account for serial correlation. Standard bootstrap resampling was used for tendencies because no serial correlation was evident. We tested the significance of ENSO composite anomalies using a permutation test (1000 samples). For global composites, we controlled the false discovery rate using the Benjamini--Hochberg (BH-FDR) procedure at \(\alpha=0.15\) and reported the largest \(p\)-value passing the procedure.
+
+\section{Results}
+\label{sec:results}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-without-seasonality-mini.pdf}
+  \caption{Lag correlation of Ni\~no-3.4
+      with (a) global and tropical mean surface temperature (GMST and
+      TMST) and (b) GMST and TMST tendencies. Filled circles indicate
+      statistical significance at the 5\% level. Results for detrended
+      time series are shown in dark colors.}
+  \label{fig:no-seasonality}
+\end{figure}
+
+Correlations of Ni\~no-3.4 with GMST and TMST are largest at lags of three and two months, respectively (Figure \ref{fig:no-seasonality}a). When trends are not removed, none of the lag correlations of Ni\~no-3.4 with GMST are statistically significant (5\% level). In contrast, statistically significant lag correlations of Ni\~no-3.4 with TMST extend to a lag of nine months. Detrending increases the lag correlations substantially---the GMST correlation with Ni\~no-3.4 at a three-month lag increases from 0.23 to 0.47, and the TMST correlation with Ni\~no-3.4 at a two-month lag increases from 0.53 to 0.79. Ni\~no-3.4 is significantly positively correlated with GMST tendencies only at zero lag and with TMST tendencies only at lags zero and one (Figure \ref{fig:no-seasonality}b), which is consistent with the atmospheric bridge paradigm of radiative and heat fluxes responding quickly to circulation anomalies \cite{Klein1999remote}. The tendency lag correlations for detrended and raw data are indistinguishable because differencing the data effectively detrends it. Area-weighted global averages of the gridpoint correlations show the same time-lag structure and peak at a lag of three months for detrended temperatures (Figure \ref{fig:no-seasonality-cor-map}) and at zero lag for temperature tendencies (Figure \ref{fig:no-seasonality-cor-map-diff}).
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-with-seasonality-2-lines.pdf}
+  \caption{Month-dependent lag correlations of Ni\~no-3.4 with (a)
+    global mean surface temperature (GMST) and (b) tropical mean
+    surface temperature (TMST), without detrending. The x-axis shows
+    the target month (base month plus lag), and each line corresponds
+    to a different base month (June--May) and spans lags of 0–16
+    months. Open and filled dots indicate statistical significance at
+    the 5\% and 1\% levels, respectively. Vertical dotted lines mark
+    the target months December--February.}
+  \label{fig:with-seasonality}
+\end{figure}
+
+Month-dependent lag correlations of Ni\~no-3.4 with GMST and TMST are phase-locked to the annual cycle. For June--February base months, they peak for target months in boreal winter (Figure \ref{fig:with-seasonality}). For June--December base months, GMST correlations are highest for January target months (0.30--0.48), followed by February target months (0.28--0.43) (Figure \ref{fig:with-seasonality}a). For June--February base months, correlations of Ni\~no-3.4 with TMST peak for February target months (0.58--0.70; Figure \ref{fig:with-seasonality}b). Peak GMST and TMST lag correlations for June--April base months are larger than the corresponding all-months peaks without detrending (0.23 and 0.53, respectively; Figure \ref{fig:no-seasonality}a). Despite seasonal variations in temperature and Ni\~no-3.4 variances, the all-months lag correlations are well approximated by averaging the month-dependent lag correlations over base months (Figure \ref{fig:pooled-vs-ave}). For June--February base months, GMST lag correlations decrease sharply between February and March target months (by 0.09--0.14). The decrease for TMST is smaller (0.02--0.08), and Ni\~no-3.4 persistence changes little between these months, which suggests that extratropical temperature variability contributes to the sharp decrease in GMST correlations. For June--February base months, statistically significant lag correlations between Ni\~no-3.4 and TMST extend into the boreal summer following the ENSO peak. For April and May base months, GMST lag correlations decrease into boreal summer but rebound in the following boreal winter, peaking for a January target month (0.29 for April, not statistically significant, and 0.30 for May). TMST lag correlations also decrease into boreal summer. In fall, the decrease pauses for April, while correlations rebound modestly into winter for May. Both remain substantially below the winter correlations for a June base month. This behavior is consistent with April and May Ni\~no-3.4 values being modestly correlated with the ENSO state of the following winter.
+
+A notable feature of the month-dependent lag correlations is that, for common target months, the curves for June--August base months tend to lie above those for December--February base months, including at their peaks. Consequently, lag correlations for the same target month are often larger at longer lags. The offsets of the lag correlation curves are largely attributable to weak, statistically insignificant trends in Ni\~no-3.4 that are positive in boreal summer and negative in winter. Because GMST and TMST warm strongly over the analysis period, the Ni\~no-3.4 trends contribute positively to the lag covariances for summer base months and negatively for winter base months. After detrending, the expected dependence on lag is largely restored: for the same target month, lag correlations tend to be larger at shorter lags (Figure \ref{fig:with-seasonality-detrended}). Detrending also increases most lag correlations and extends the range of statistically significant correlations. Despite these changes, much of the target-month dependence is retained. For June--January base months, detrended GMST correlations still peak for January target months, whereas detrended TMST correlations exhibit a broader maximum extending into boreal spring.
+
+\begin{figure}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/zonal-mean-composite-window.pdf}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/mean-tropics-composite-window.pdf}
+  \caption{Composites of (a, c) zonal (sinusoidal spacing in latitude) and
+      (b, d) tropical meridional mean surface temperature anomalies from
+      June (year 0) through September (year +1) during warm and cool
+      ENSO years. White and black dots indicate statistical
+      significance at the 5\% and 1\% levels, respectively. Dashed
+      lines in panels b and d show Indian (green), South China Sea
+      (purple), tropical Pacific (red), South America (orange),
+      tropical Atlantic (blue), and Africa (olive) regional
+      boundaries.}
+  \label{fig:composite}
+\end{figure}
+
+To identify the sources of seasonality in the month-dependent relations with GMST, we computed warm and cool ENSO composites of detrended zonal-mean surface temperature anomalies (Figs.\ \ref{fig:composite}a, c) over a 16-month window spanning the ENSO development and decay life cycle. For the most part, statistically significant zonal-mean anomalies are concentrated in the tropics, with only scattered significant anomalies at extratropical latitudes. Early in the ENSO cycle, statistically significant zonal-mean anomalies are concentrated near the equator. Beginning in November, they extend southward to about 20\textdegree S, where they persist through July, while their northward extent reaches about 20\textdegree N briefly in October and again in February. The broad February signal, which remains fairly strong near the equator and extends farther northward than in December and January, is consistent with the peak correlation of TMST and Ni\~no-3.4 that occurs in February. Near-equatorial anomalies fade by May/June following the boreal winter peak as the ENSO cycle ends. Off-equatorial tropical anomalies persist longer, especially in the warm ENSO composites. Without detrending, the warm composites are nearly unchanged, the cool composites are weaker, and fewer values are significant in both phases (Figs.\ \ref{fig:composite-nodetrend}--\ref{fig:composite-maps-nodetrend}).
+
+Tropical meridional mean composites (Figs.\ \ref{fig:composite}b, d) decompose by longitude the tropical zonal-mean signals (Figs.\ \ref{fig:composite}a, c). The dominant ENSO signal in tropical meridional mean surface temperature is the expected direct one in the central-eastern tropical Pacific, where it persists for nearly 12 months. Significant anomalies in the Indian region appear in late boreal fall (October/November) and persist for nearly a year. In the South China Sea region, warm ENSO anomalies last from December to September, while cool ENSO anomalies are shorter-lived and more longitudinally limited. South American regional anomalies are widespread by November and last until the following June, with warm-phase anomalies lasting longer than the cool-phase ones. In the tropical Atlantic, the warm-phase signal has a broad longitudinal extent in February that persists for several months, while the cool-phase signal is mostly not statistically significant. Warm ENSO anomalies in the tropical Atlantic region expand eastward into Africa in February, when anomalies in the Indian and South China Sea regions have their maximum longitudinal extent.
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/basin-mean-tropics-composite-window.pdf}
+  \caption{Area-weighted regional contributions to the tropical mean
+    temperature composites as a function of month for (a) the tropics,
+    tropical Pacific, and all remote regions combined, and (b) the
+    five remote regions. Open and filled dots indicate statistical
+    significance at the 5\% and 1\% levels, respectively. See Fig.\
+    \ref{fig:map-box} for region domains.}
+  \label{fig:basin-composite}
+\end{figure}
+ 
+To quantify when and how much remote regions contribute to tropical mean anomalies, we computed area-weighted regional mean composites (Figure \ref{fig:basin-composite}). Warm ENSO TMST composites peak in February, while cool ones show a weaker, less well-defined peak in January--February (Figure \ref{fig:basin-composite}a; see also Figure \ref{fig:asymmetry}). We find that surface temperatures outside the tropical Pacific are responsible for the timing of the TMST peak. Early in the ENSO cycle (June--September), the tropical Pacific accounts for nearly all TMST anomalies. However, as tropical Pacific anomalies peak in November/December and decay, the contribution of remote regions grows, matches the tropical Pacific contribution, and peaks in February. 
+The February peaks in TMST and the remote contribution are larger for warm ENSO events than for cool ones. The warm ENSO temperature composites for all remote regions peak in February, except for South America, which peaks in March (Figure \ref{fig:basin-composite}b). Tropical Atlantic and South China Sea anomalies develop later than those in other regions, especially for cool events; cool-event anomalies are not statistically significant in the tropical Atlantic. Remote contributions to the February warm ENSO peak are roughly comparable except for Africa, whose larger contribution reflects widespread warming (Figure \ref{fig:composite}b).
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/warm-composite-window-world-map.png}
+  \noindent \includegraphics[width=\linewidth]{../figures/cool-composite-window-world-map.png}
+  \caption{Warm ENSO (top two rows) and cool ENSO (bottom
+    two rows) composites of detrended surface temperature anomalies for
+    November--April. Shading indicates statistically significant
+    anomalies after BH-FDR control (all six maps per phase together)
+    at the 15\% level; $p_{max}$ is the largest p-value passing BH-FDR
+    control.}
+  \label{fig:composite-maps}
+\end{figure}
+
+Although zonal-mean ENSO-related temperature anomalies are mostly confined to the tropics, some prominent signals appear outside the tropics (Figure \ref{fig:composite-maps}). During warm ENSO, strong warm anomalies are present in December over western and central Canada, extending into portions of Alaska and the northern Midwestern US. Also during warm ENSO, warm anomalies cover Southern Africa in December--April and extend northward into East Africa in February--April; cool ENSO shows an approximately opposite pattern. In November of warm ENSO years, positive anomalies span much of western and central Europe, while December warming is weaker and extends from Britain to Poland (see Figure \ref{fig:composite-maps-europe} for a zoom). During cool ENSO, significant negative anomalies appear on the west coast of North America in December, February, and March; a broad region of negative anomalies covers the interior of Asia in January, when positive anomalies are centered over the Arctic Ocean. Australia exhibits sporadic positive anomalies during warm ENSO and negative anomalies during cool ENSO.
+
+\section{Summary and conclusions}
+\label{sec:conclusions}
+
+The influence of ENSO on global mean surface temperature (GMST) is substantial and predictable. Short-term ENSO-related changes in GMST \cite<0.1--0.2\textdegree C per event;>[]{Tippett2026enso-gmt} are comparable to a decade of the long-term trend \cite<$\sim$0.2\textdegree C decade$^{-1}$;>[]{IPCC2021WGI} and can be forecast seasons in advance. Here, we build on prior studies by explicitly examining detrended temperatures, comparing the Ni\~no-3.4 relation to both global and tropical mean surface temperatures (TMST), and analyzing the seasonality of the relation and the spread of heating anomalies across the globe.
+
+When all months are pooled, the correlation between Ni\~no-3.4 and GMST maximizes at a three-month lag (Figure \ref{fig:no-seasonality}), similar to the results of \citeA{Trenberth2002evolution}. That study, using data for 1950--1998, found an overall stronger correlation than we find for 1979--2026. We find similar results to theirs for the common period (1979--1998), and correlations for 1999--2026 are substantially lower (not shown). The stronger trend in GMST over the more recent period 1999--2026 results in ENSO explaining less variance and likely accounts for the overall weaker correlation found here. Specifically, a linear trend explains 53\% of monthly GMST variance for 1950--1998 and 80\% for 1979--2026. 
+Linear detrending, while not providing a physics-based separation of externally forced and ENSO-related variability, removes much of the long-term warming signal and makes the ENSO signal more apparent. In contrast to the correlations, the ENSO composites are relatively insensitive to detrending, more so for warm ENSO, whose years are spread over the record so that trend contributions largely cancel (Figs.\ \ref{fig:composite-nodetrend}--\ref{fig:composite-maps-nodetrend}). We also find that Ni\~no-3.4 has a much stronger relation to TMST than to the global mean, with the detrended Ni\~no-3.4 explaining about 60\% of the variance of detrended TMST months later (Figure \ref{fig:no-seasonality}a). GMST tendencies (month-to-month changes) are significantly positively correlated with Ni\~no-3.4 at zero lag only, which is consistent with the atmospheric bridge and the timescale of Rossby wave development and propagation.
+
+Month-dependent lag correlations are effective for diagnosing seasonality \cite{DelSoleBuckleyTippett2026} and have been used extensively in ENSO studies to quantify the spring persistence/predictability barrier \cite{Liu:ENSO:2019,Tian2019,Tippett2019:ENSO,torrence1998annual}. Here month-dependent lag correlations show that the relations of Ni\~no-3.4 with GMST and TMST are phase-locked to the annual cycle and peak for target months in boreal winter (Figure \ref{fig:with-seasonality}). Correlations thus depend primarily on target month rather than lag. Averaging the month-dependent lag correlations over base months recovers the oft-cited result that GMST lags Ni\~no-3.4 by about three months, demonstrating that this apparent lag emerges from averaging over a seasonally varying, phase-locked mechanism rather than from a season-independent lag operating throughout the year.
+
+ENSO life-cycle composites show that statistically significant zonal-mean surface temperature anomalies are mostly confined to the tropics (Figure \ref{fig:composite}a). ENSO-related tropical meridional mean temperature anomalies outside the tropical Pacific emerge at different times in the ENSO cycle, consistent with atmospheric bridge mechanisms, and in-phase anomalies cover nearly the entire tropical band in January/February/March (Figure \ref{fig:composite}b). Regional composites show that during warm ENSO events, tropical regions outside the Pacific do not contribute significantly to TMST until October; by February, the remote regions contribute nearly twice as much to the TMST anomaly as the tropical Pacific (Figure \ref{fig:basin-composite}a). This feature appears to explain the February TMST peak in the month-dependent lag correlations. For cool ENSO, it is November before the remote tropical anomaly is significant, and the remote contribution approximately matches that of the Pacific. Thus, although tropical Pacific anomalies are present from June onward, significant remote tropical anomalies appear only in boreal fall and winter, which suggests that the atmospheric bridge mechanisms connecting the tropical Pacific to remote regions operate mainly in those seasons rather than throughout the year.
+
+We tested warm--cool ENSO asymmetry in the composites and found that significant zonal-mean asymmetry is concentrated in the tropics, mostly 5--20\textdegree S in January--April, when warm anomalies exceed cool ones in magnitude (Figure \ref{fig:asymmetry}a). The larger February peak of warm ENSO TMST (Figure \ref{fig:basin-composite}a) is due to regions outside the tropical Pacific, namely the Maritime Continent, northern South America, the tropical Atlantic, and Africa. Tropical Pacific anomalies, however, are nearly symmetric in February (Figure \ref{fig:asymmetry}b). In December--January, cool anomalies are larger near the date line, which is consistent with La Ni\~na anomalies tending west of El Ni\~no anomalies. Cool anomalies also persist over the central Pacific in May--September of the following year (Figure \ref{fig:asymmetry}b), which likely reflects multi-year La Ni\~na events in the record.
+
+Outside the tropics, there are some well-known temperature signals in the higher latitudes \cite{Halpert1992surface}, including a strong warm anomaly during El Ni\~no in December over North America \cite{Becker2024impact,Ropelewski1986north} and a cool anomaly over interior Asia in January during La Ni\~na \cite{Luo2021connection}, as seen in Figure \ref{fig:composite-maps}. The warm anomalies over Europe in November and, to a lesser extent, December are consistent with the documented early-winter ENSO teleconnection to the North Atlantic--European sector \cite{King2018importance}. The zonal-mean composites suggest poleward propagation of temperature anomalies in the northern extratropics throughout the winter and spring, although these anomalies are not statistically significant.
+
+The distinctive space--time structure of the ENSO temperature response (e.g., Figure \ref{fig:composite}) suggests two directions for future work. First, how well climate models reproduce the observed seasonal evolution and spatial structure of these anomalies, including their zonal and meridional mean patterns, remains to be assessed. Such comparisons could help identify which aspects of ENSO teleconnections are robustly represented and which are not. Second, whether and how these patterns change in a warming climate could be examined in climate projections \cite{Mcgregor2022projected}.
+
+\section*{Open Research Section}
+NOAAGlobalTemp version 6.1 data are available from \citeA{NOAAGlobalTemp6p1} at \url{https://www.ncei.noaa.gov/products/land-based-station/noaa-global-temp}. NOAA Extended Reconstructed SST V6 (ERSSTv6) data are available from \citeA{NCEIERSSTv6}. The warm and cool ENSO classification used for the composites was taken from the table of cold and warm episodes by season based on the Oceanic Ni\~no Index (ONI, version 6), available from \citeA{ONIv6episodes}. 
+
+\section*{Conflict of Interest}
+The authors declare no conflicts of interest.
+
+\acknowledgments
+We thank Michelle L. L’Heureux for helpful discussions and suggestions. EJB acknowledges support from NSF (2223262). The authors also acknowledge the use of AI tools, including OpenAI's ChatGPT and Anthropic's Claude, to assist with code and manuscript editing.
+
+\begin{thebibliography}{}
+
+\bibitem [\protect \citeauthoryear {%
+Alexander%
+\ \protect \BOthers {.}}{%
+Alexander%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2002}}%
+}]{%
+Alexander2002atmospheric}
+\APACinsertmetastar {%
+Alexander2002atmospheric}%
+\begin{APACrefauthors}%
+Alexander, M\BPBI A.%
+, Blad{\'e}, I.%
+, Newman, M.%
+, Lanzante, J\BPBI R.%
+, Lau, N\BHBI C.%
+\BCBL {}\ \BBA {} Scott, J\BPBI D.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2002}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The atmospheric bridge: The influence of ENSO
+  teleconnections on air---sea interaction over the global oceans}} {{The
+  atmospheric bridge: The influence of ENSO teleconnections on air---sea
+  interaction over the global oceans}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{15}{}{2205--2231}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0442(2002)015<2205:TABTIO>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Angell%
+}{%
+Angell%
+}{%
+{\protect \APACyear {1981}}%
+}]{%
+Angell1981comparison}
+\APACinsertmetastar {%
+Angell1981comparison}%
+\begin{APACrefauthors}%
+Angell, J\BPBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1981}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Comparison of variations in atmospheric quantities with
+  sea surface temperature variations in the equatorial eastern {Pacific}}
+  {Comparison of variations in atmospheric quantities with sea surface
+  temperature variations in the equatorial eastern {Pacific}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Monthly Weather Review}{109}{}{230--243}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0493(1981)109<0230:COVIAQ>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Angell%
+}{%
+Angell%
+}{%
+{\protect \APACyear {2000}}%
+}]{%
+Angell2000tropospheric}
+\APACinsertmetastar {%
+Angell2000tropospheric}%
+\begin{APACrefauthors}%
+Angell, J\BPBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2000}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Tropospheric temperature variations adjusted for {El
+  Ni\~no}, 1958--1998} {Tropospheric temperature variations adjusted for {El
+  Ni\~no}, 1958--1998}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Geophysical Research:
+  Atmospheres}{105}{}{11841--11849}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2000JD900044} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Barnston%
+, Chelliah%
+\BCBL {}\ \BBA {} Goldenberg%
+}{%
+Barnston%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1997}}%
+}]{%
+Barnston1997}
+\APACinsertmetastar {%
+Barnston1997}%
+\begin{APACrefauthors}%
+Barnston, A\BPBI G.%
+, Chelliah, M.%
+\BCBL {}\ \BBA {} Goldenberg, S\BPBI B.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1997}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Documentation of a highly ENSO-related SST region in
+  the equatorial Pacific}} {{Documentation of a highly ENSO-related SST region
+  in the equatorial Pacific}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Atmosphere-Ocean}{35}{}{367-383}.
+\newblock
+\begin{APACrefDOI} \doi{10.1080/07055900.1997.9649597} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Becker%
+\ \BBA {} Tippett%
+}{%
+Becker%
+\ \BBA {} Tippett%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+Becker2024impact}
+\APACinsertmetastar {%
+Becker2024impact}%
+\begin{APACrefauthors}%
+Becker, E\BPBI J.%
+\BCBT {}\ \BBA {} Tippett, M\BPBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Impact of {ENSO} and trends on the distribution of
+  {North American} wintertime daily temperature} {Impact of {ENSO} and trends
+  on the distribution of {North American} wintertime daily temperature}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{37}{}{3509-3520}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/JCLI-D-23-0569.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+DelSole%
+, Buckley%
+\BCBL {}\ \BBA {} Tippett%
+}{%
+DelSole%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+DelSoleBuckleyTippett2026}
+\APACinsertmetastar {%
+DelSoleBuckleyTippett2026}%
+\begin{APACrefauthors}%
+DelSole, T.%
+, Buckley, M\BPBI W.%
+\BCBL {}\ \BBA {} Tippett, M\BPBI K.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Detecting Month-Dependent Predictability with Periodic
+  Autoregressive Models: {Reemergence} and Predictability Barriers} {Detecting
+  month-dependent predictability with periodic autoregressive models:
+  {Reemergence} and predictability barriers}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{}{}{}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/JCLI-D-26-0225.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Foster%
+\ \BBA {} Rahmstorf%
+}{%
+Foster%
+\ \BBA {} Rahmstorf%
+}{%
+{\protect \APACyear {2011}}%
+}]{%
+Foster2011global}
+\APACinsertmetastar {%
+Foster2011global}%
+\begin{APACrefauthors}%
+Foster, G.%
+\BCBT {}\ \BBA {} Rahmstorf, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2011}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Global temperature evolution 1979--2010} {Global
+  temperature evolution 1979--2010}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Environmental Research Letters}{6}{}{044022}.
+\newblock
+\begin{APACrefDOI} \doi{10.1088/1748-9326/6/4/044022} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Halpert%
+\ \BBA {} Ropelewski%
+}{%
+Halpert%
+\ \BBA {} Ropelewski%
+}{%
+{\protect \APACyear {1992}}%
+}]{%
+Halpert1992surface}
+\APACinsertmetastar {%
+Halpert1992surface}%
+\begin{APACrefauthors}%
+Halpert, M\BPBI S.%
+\BCBT {}\ \BBA {} Ropelewski, C\BPBI F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1992}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Surface temperature patterns associated with the
+  {Southern Oscillation}} {Surface temperature patterns associated with the
+  {Southern Oscillation}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{5}{}{577--593}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0442(1992)005<0577:STPAWT>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Huang%
+\ \protect \BOthers {.}}{%
+Huang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+{\protect \APACexlab {{\protect \BCnt {1}}}}}]{%
+Huang:ERSST6}
+\APACinsertmetastar {%
+Huang:ERSST6}%
+\begin{APACrefauthors}%
+Huang, B.%
+, Yin, X.%
+, Boyer, T.%
+, Liu, C.%
+, Menne, M.%
+, Rao, Y\BPBI D.%
+\BDBL {}Zhang, H\BHBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025{\protect \BCnt {1}}}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Extended reconstructed sea surface temperature, version
+  6 ({ERSSTv6}). {P}art {I}: an artificial neural network approach} {Extended
+  reconstructed sea surface temperature, version 6 ({ERSSTv6}). {P}art {I}: an
+  artificial neural network approach}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{38}{}{1105--1121}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/jcli-d-23-0707.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Huang%
+\ \protect \BOthers {.}}{%
+Huang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2025}}%
+{\protect \APACexlab {{\protect \BCnt {2}}}}}]{%
+NCEIERSSTv6}
+\APACinsertmetastar {%
+NCEIERSSTv6}%
+\begin{APACrefauthors}%
+Huang, B.%
+, Yin, X.%
+, Boyer, T.%
+, Liu, C.%
+, Menne, M\BPBI J.%
+, Rao, Y\BPBI D.%
+\BDBL {}Zhang, H\BHBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2025{\protect \BCnt {2}}}{}{}.
+\newblock
+\APACrefbtitle {\normalfont{NOAA Extended Reconstructed Sea Surface Temperature
+  (ERSST), Version 6 [Dataset]}.} {\normalfont{NOAA Extended Reconstructed Sea
+  Surface Temperature (ERSST), Version 6 [Dataset]}.}
+\newblock
+\APACaddressPublisher{}{{NOAA National Centers for Environmental Information}}.
+\newblock
+\begin{APACrefDOI} \doi{10.25921/z7cw-es89} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Huang%
+, Yin%
+, Menne%
+, Vose%
+\BCBL {}\ \BBA {} Zhang%
+}{%
+Huang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+Huang2022improvements}
+\APACinsertmetastar {%
+Huang2022improvements}%
+\begin{APACrefauthors}%
+Huang, B.%
+, Yin, X.%
+, Menne, M\BPBI J.%
+, Vose, R.%
+\BCBL {}\ \BBA {} Zhang, H\BHBI M.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Improvements to the Land Surface Air Temperature
+  Reconstruction in {NOAAGlobalTemp}: An Artificial Neural Network Approach}
+  {Improvements to the land surface air temperature reconstruction in
+  {NOAAGlobalTemp}: An artificial neural network approach}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Artificial Intelligence for the Earth
+  Systems}{1}{}{e220032}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/AIES-D-22-0032.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Huang%
+, Yin%
+, Menne%
+\BCBL {}\ \BBA {} Vose%
+}{%
+Huang%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2026}}%
+}]{%
+NOAAGlobalTemp6p1}
+\APACinsertmetastar {%
+NOAAGlobalTemp6p1}%
+\begin{APACrefauthors}%
+Huang, B.%
+, Yin, X.%
+, Menne, M\BPBI J.%
+\BCBL {}\ \BBA {} Vose, R\BPBI S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {\normalfont{NOAA Global Surface Temperature Dataset
+  (NOAAGlobalTemp), Version 6.1 [Dataset]}.} {\normalfont{NOAA Global Surface
+  Temperature Dataset (NOAAGlobalTemp), Version 6.1 [Dataset]}.}
+\newblock
+\APACaddressPublisher{}{{NOAA National Centers for Environmental Information}}.
+\newblock
+\begin{APACrefDOI} \doi{10.25921/vvaa-wq11} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{IPCC}%
+}{%
+{IPCC}%
+}{%
+{\protect \APACyear {2021}}%
+}]{%
+IPCC2021WGI}
+\APACinsertmetastar {%
+IPCC2021WGI}%
+\begin{APACrefauthors}%
+{IPCC}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYear{2021}.
+\newblock
+\APACrefbtitle {{Climate Change 2021: The Physical Science Basis. Contribution
+  of Working Group I to the Sixth Assessment Report of the Intergovernmental
+  Panel on Climate Change}} {{Climate Change 2021: The Physical Science Basis.
+  Contribution of Working Group I to the Sixth Assessment Report of the
+  Intergovernmental Panel on Climate Change}}\ (V.~Masson-Delmotte\ \BOthers
+  {.}, \BEDS{}).
+\newblock
+\APACaddressPublisher{Cambridge, United Kingdom and New York, NY,
+  USA}{Cambridge University Press}.
+\newblock
+\begin{APACrefDOI} \doi{10.1017/9781009157896} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+King%
+\ \protect \BOthers {.}}{%
+King%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+King2018importance}
+\APACinsertmetastar {%
+King2018importance}%
+\begin{APACrefauthors}%
+King, M\BPBI P.%
+, Herceg-Buli{\'c}, I.%
+, Blad{\'e}, I.%
+, Garc{\'\i}a-Serrano, J.%
+, Keenlyside, N.%
+, Kucharski, F.%
+\BDBL {}Sobolowski, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Importance of late fall ENSO teleconnection in the
+  Euro-Atlantic sector}} {{Importance of late fall ENSO teleconnection in the
+  Euro-Atlantic sector}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Bulletin of the American Meteorological
+  Society}{99}{}{1337--1343}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/BAMS-D-17-0020.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Klein%
+, Soden%
+\BCBL {}\ \BBA {} Lau%
+}{%
+Klein%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {1999}}%
+}]{%
+Klein1999remote}
+\APACinsertmetastar {%
+Klein1999remote}%
+\begin{APACrefauthors}%
+Klein, S\BPBI A.%
+, Soden, B\BPBI J.%
+\BCBL {}\ \BBA {} Lau, N\BHBI C.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1999}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Remote sea surface temperature variations during ENSO:
+  Evidence for a tropical atmospheric bridge}} {{Remote sea surface temperature
+  variations during ENSO: Evidence for a tropical atmospheric bridge}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{12}{}{917--932}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0442(1999)012<0917:RSSTVD>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Lean%
+\ \BBA {} Rind%
+}{%
+Lean%
+\ \BBA {} Rind%
+}{%
+{\protect \APACyear {2008}}%
+}]{%
+Lean2008natural}
+\APACinsertmetastar {%
+Lean2008natural}%
+\begin{APACrefauthors}%
+Lean, J\BPBI L.%
+\BCBT {}\ \BBA {} Rind, D\BPBI H.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2008}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {How natural and anthropogenic influences alter global
+  and regional surface temperatures: 1889 to 2006} {How natural and
+  anthropogenic influences alter global and regional surface temperatures: 1889
+  to 2006}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{35}{}{}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2008GL034864} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+L'Heureux%
+\ \protect \BOthers {.}}{%
+L'Heureux%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2020}}%
+}]{%
+Heureux:Chapter}
+\APACinsertmetastar {%
+Heureux:Chapter}%
+\begin{APACrefauthors}%
+L'Heureux, M\BPBI L.%
+, Levine, A.%
+, Newman, M.%
+, Ganter, C.%
+, Luo, J\BHBI J.%
+, Tippett, M\BPBI K.%
+\BCBL {}\ \BBA {} Stockdale, T.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{ENSO Prediction}} {{ENSO Prediction}}.{\BBCQ}
+\newblock
+\BIn{} M.~McPhaden, A.~Santoso\BCBL {}\ \BBA {} W.~Cai\ (\BEDS), \APACrefbtitle
+  {{El Ni\~{n}o-Southern Oscillation (ENSO) in a Changing Climate}.} {{El
+  Ni\~{n}o-Southern Oscillation (ENSO) in a Changing Climate}.}
+\newblock
+\APACaddressPublisher{}{AGU}.
+\newblock
+\begin{APACrefDOI} \doi{10.1002/9781119548164.ch10} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Liu%
+, Jin%
+\BCBL {}\ \BBA {} Rong%
+}{%
+Liu%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2018}}%
+}]{%
+Liu:ENSO:2019}
+\APACinsertmetastar {%
+Liu:ENSO:2019}%
+\begin{APACrefauthors}%
+Liu, Z.%
+, Jin, Y.%
+\BCBL {}\ \BBA {} Rong, X.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2018}{2019/09/17}{}.
+\newblock
+{\BBOQ}\APACrefatitle {A Theory for the Seasonal Predictability Barrier:
+  Threshold, Timing, and Intensity} {A theory for the seasonal predictability
+  barrier: Threshold, timing, and intensity}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Climate}{32}{}{423--443}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/JCLI-D-18-0383.1} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Luo%
+, Luo%
+, Dai%
+, Simmonds%
+\BCBL {}\ \BBA {} Wu%
+}{%
+Luo%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2021}}%
+}]{%
+Luo2021connection}
+\APACinsertmetastar {%
+Luo2021connection}%
+\begin{APACrefauthors}%
+Luo, B.%
+, Luo, D.%
+, Dai, A.%
+, Simmonds, I.%
+\BCBL {}\ \BBA {} Wu, L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2021}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{A connection of winter Eurasian cold anomaly to the
+  modulation of Ural blocking by ENSO}} {{A connection of winter Eurasian cold
+  anomaly to the modulation of Ural blocking by ENSO}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{48}{}{e2021GL094304}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2021GL094304} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+McGregor%
+, Cassou%
+, Kosaka%
+\BCBL {}\ \BBA {} Phillips%
+}{%
+McGregor%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2022}}%
+}]{%
+Mcgregor2022projected}
+\APACinsertmetastar {%
+Mcgregor2022projected}%
+\begin{APACrefauthors}%
+McGregor, S.%
+, Cassou, C.%
+, Kosaka, Y.%
+\BCBL {}\ \BBA {} Phillips, A\BPBI S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2022}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{Projected ENSO teleconnection changes in CMIP6}}
+  {{Projected ENSO teleconnection changes in CMIP6}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{49}{}{e2021GL097511}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2021GL097511} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+{NOAA Climate Prediction Center}%
+}{%
+{NOAA Climate Prediction Center}%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+ONIv6episodes}
+\APACinsertmetastar {%
+ONIv6episodes}%
+\begin{APACrefauthors}%
+{NOAA Climate Prediction Center}.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+\APACrefbtitle {\normalfont{Cold and Warm Episodes by Season (ERSSTv6): Oceanic
+  Ni\~no Index (ONI) Historical El Ni\~no/La Ni\~na Episodes (1950--Present)
+  [Dataset]}.} {\normalfont{Cold and Warm Episodes by Season (ERSSTv6): Oceanic
+  Ni\~no Index (ONI) Historical El Ni\~no/La Ni\~na Episodes (1950--Present)
+  [Dataset]}.}
+\newblock
+\begin{APACrefURL}
+  \url{https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/}
+  \end{APACrefURL}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Raghuraman%
+\ \protect \BOthers {.}}{%
+Raghuraman%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2024}}%
+}]{%
+Raghuraman20242023}
+\APACinsertmetastar {%
+Raghuraman20242023}%
+\begin{APACrefauthors}%
+Raghuraman, S\BPBI P.%
+, Soden, B.%
+, Clement, A.%
+, Vecchi, G.%
+, Menemenlis, S.%
+\BCBL {}\ \BBA {} Yang, W.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{The 2023 global warming spike was driven by the El
+  Ni{\~n}o--Southern Oscillation}} {{The 2023 global warming spike was driven
+  by the El Ni{\~n}o--Southern Oscillation}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Atmospheric Chemistry and Physics}{24}{}{11275--11283}.
+\newblock
+\begin{APACrefDOI} \doi{10.5194/acp-24-11275-2024} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Rantanen%
+\ \BBA {} Laaksonen%
+}{%
+Rantanen%
+\ \BBA {} Laaksonen%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+Rantanen2024jump}
+\APACinsertmetastar {%
+Rantanen2024jump}%
+\begin{APACrefauthors}%
+Rantanen, M.%
+\BCBT {}\ \BBA {} Laaksonen, A.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The jump in global temperatures in {September} 2023 is
+  extremely unlikely due to internal climate variability alone} {The jump in
+  global temperatures in {September} 2023 is extremely unlikely due to internal
+  climate variability alone}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{npj Climate and Atmospheric Science}{7}{}{34}.
+\newblock
+\begin{APACrefDOI} \doi{10.1038/s41612-024-00582-9} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Ropelewski%
+\ \BBA {} Halpert%
+}{%
+Ropelewski%
+\ \BBA {} Halpert%
+}{%
+{\protect \APACyear {1986}}%
+}]{%
+Ropelewski1986north}
+\APACinsertmetastar {%
+Ropelewski1986north}%
+\begin{APACrefauthors}%
+Ropelewski, C\BPBI F.%
+\BCBT {}\ \BBA {} Halpert, M\BPBI S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1986}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{North American} precipitation and temperature patterns
+  associated with the {El Ni{\~n}o/Southern Oscillation (ENSO)}} {{North
+  American} precipitation and temperature patterns associated with the {El
+  Ni{\~n}o/Southern Oscillation (ENSO)}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Monthly Weather Review}{114}{}{2352--2362}.
+\newblock
+\begin{APACrefDOI} \doi{10.1175/1520-0493(1986)114<2352:NAPATP>2.0.CO;2}
+  \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tian%
+, Ren%
+, Jin%
+\BCBL {}\ \BBA {} Stuecker%
+}{%
+Tian%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2019}}%
+}]{%
+Tian2019}
+\APACinsertmetastar {%
+Tian2019}%
+\begin{APACrefauthors}%
+Tian, B.%
+, Ren, H\BHBI L.%
+, Jin, F\BHBI F.%
+\BCBL {}\ \BBA {} Stuecker, M\BPBI F.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2019}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Diagnosing the representation and causes of the {ENSO}
+  persistence barrier in {CMIP5} simulations} {Diagnosing the representation
+  and causes of the {ENSO} persistence barrier in {CMIP5} simulations}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Climate Dynamics}{53}{}{2147--2160}.
+\newblock
+\begin{APACrefDOI} \doi{10.1007/s00382-019-04810-4} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tippett%
+\ \BBA {} Becker%
+}{%
+Tippett%
+\ \BBA {} Becker%
+}{%
+{\protect \APACyear {2024}}%
+}]{%
+Tippett2024trends}
+\APACinsertmetastar {%
+Tippett2024trends}%
+\begin{APACrefauthors}%
+Tippett, M\BPBI K.%
+\BCBT {}\ \BBA {} Becker, E\BPBI J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2024}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Trends, skill, and sources of skill in initialized
+  climate forecasts of global mean temperature} {Trends, skill, and sources of
+  skill in initialized climate forecasts of global mean temperature}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{51}{}{e2024GL110703}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2024GL110703} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tippett%
+\ \BBA {} Becker%
+}{%
+Tippett%
+\ \BBA {} Becker%
+}{%
+{\protect \APACyear {2026}}%
+}]{%
+Tippett2026enso-gmt}
+\APACinsertmetastar {%
+Tippett2026enso-gmt}%
+\begin{APACrefauthors}%
+Tippett, M\BPBI K.%
+\BCBT {}\ \BBA {} Becker, E\BPBI J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2026}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {{ENSO}-conditioned evolution of global mean surface
+  temperature} {{ENSO}-conditioned evolution of global mean surface
+  temperature}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Geophysical Research Letters}{53}{}{e2026GL124175}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2026GL124175} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+% \bibitem [\protect \citeauthoryear {%
+% Tippett%
+% , Becker%
+% , Lee%
+% \BCBL {}\ \BBA {} L'Heureux%
+% }{%
+% Tippett%
+% \ \protect \BOthers {.}}{%
+% {\protect \APACyear {2026}}%
+% }]{%
+% Tippett2026enso-hdd}
+% \APACinsertmetastar {%
+% Tippett2026enso-hdd}%
+% \begin{APACrefauthors}%
+% Tippett, M\BPBI K.%
+% , Becker, E\BPBI J.%
+% , Lee, S\BPBI H.%
+% \BCBL {}\ \BBA {} L'Heureux, M\BPBI L.%
+% \end{APACrefauthors}%
+% \unskip\
+% \newblock
+% \APACrefYearMonthDay{2026}{}{}.
+% \newblock
+% {\BBOQ}\APACrefatitle {{ENSO, weather regimes, and U.S. heating degree days}}
+%   {{ENSO, weather regimes, and U.S. heating degree days}}.{\BBCQ}
+% \newblock
+% \APACjournalVolNumPages{Weather and Forecasting}{}{}{}.
+% \newblock
+% \APACrefnote{submitted}
+% \newblock
+% \begin{APACrefDOI} \doi{10.31223/X5ZJ6W} \end{APACrefDOI}
+% \PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Tippett%
+\ \BBA {} L'Heureux%
+}{%
+Tippett%
+\ \BBA {} L'Heureux%
+}{%
+{\protect \APACyear {2020}}%
+}]{%
+Tippett2019:ENSO}
+\APACinsertmetastar {%
+Tippett2019:ENSO}%
+\begin{APACrefauthors}%
+Tippett, M\BPBI K.%
+\BCBT {}\ \BBA {} L'Heureux, M\BPBI L.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2020}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Low-dimensional representations of {Ni\~{n}o} 3.4
+  evolution and the spring persistence barrier} {Low-dimensional
+  representations of {Ni\~{n}o} 3.4 evolution and the spring persistence
+  barrier}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{npj Climate and Atmospheric Science}{3}{}{24}.
+\newblock
+\begin{APACrefDOI} \doi{10.1038/s41612-020-0128-y} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Torrence%
+\ \BBA {} Webster%
+}{%
+Torrence%
+\ \BBA {} Webster%
+}{%
+{\protect \APACyear {1998}}%
+}]{%
+torrence1998annual}
+\APACinsertmetastar {%
+torrence1998annual}%
+\begin{APACrefauthors}%
+Torrence, C.%
+\BCBT {}\ \BBA {} Webster, P\BPBI J.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{1998}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {The annual cycle of persistence in the {El
+  Ni{\~n}o/Southern Oscillation}} {The annual cycle of persistence in the {El
+  Ni{\~n}o/Southern Oscillation}}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Quarterly Journal of the Royal Meteorological
+  Society}{124}{}{1985--2004}.
+\newblock
+\begin{APACrefDOI} \doi{10.1256/smsqj.55009} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\bibitem [\protect \citeauthoryear {%
+Trenberth%
+, Caron%
+, Stepaniak%
+\BCBL {}\ \BBA {} Worley%
+}{%
+Trenberth%
+\ \protect \BOthers {.}}{%
+{\protect \APACyear {2002}}%
+}]{%
+Trenberth2002evolution}
+\APACinsertmetastar {%
+Trenberth2002evolution}%
+\begin{APACrefauthors}%
+Trenberth, K\BPBI E.%
+, Caron, J\BPBI M.%
+, Stepaniak, D\BPBI P.%
+\BCBL {}\ \BBA {} Worley, S.%
+\end{APACrefauthors}%
+\unskip\
+\newblock
+\APACrefYearMonthDay{2002}{}{}.
+\newblock
+{\BBOQ}\APACrefatitle {Evolution of {El Ni{\~n}o--Southern Oscillation} and
+  global atmospheric surface temperatures} {Evolution of {El Ni{\~n}o--Southern
+  Oscillation} and global atmospheric surface temperatures}.{\BBCQ}
+\newblock
+\APACjournalVolNumPages{Journal of Geophysical Research:
+  Atmospheres}{107}{}{AAC 5-1--AAC 5-17}.
+\newblock
+\begin{APACrefDOI} \doi{10.1029/2000JD000298} \end{APACrefDOI}
+\PrintBackRefs{\CurrentBib}
+
+\end{thebibliography}
+
+\clearpage
+\setcounter{page}{1}
+
+\section*{Supporting Information for ``The relation of ENSO with global surface temperature''}
+\begin{center}
+\noindent
+\authors{Michael K. Tippett$^1$ and Emily J. Becker$^2$}
+
+\noindent $^1${Department of Applied Physics and Applied Mathematics, Columbia University, New York, New York}
+
+\noindent $^2${University of Miami Rosenstiel School of Marine, Atmospheric, and Earth Science, Miami, Florida}
+
+\end{center}
+
+\noindent\textbf{Contents of this file}
+\begin{enumerate}
+\item Figures S1 to S10
+\end{enumerate}
+
+\clearpage
+
+\renewcommand\thefigure{S\arabic{figure}}
+
+\setcounter{figure}{0}
+
+\begin{figure}
+    \includegraphics[width=\linewidth]{../figures/map-of-boxes.pdf}
+    \caption{The tropical regions used in the composite
+      analysis.}\label{fig:map-box}
+  \end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-maps.png}
+  \caption{Lag correlation (all
+      months) of Ni\~no-3.4 with detrended surface temperature. White
+      and black dots indicate statistical significance at the 5\% and
+      1\% levels, respectively. The area-weighted global mean of the
+      correlation is shown in the title, with the lag of maximum value
+      in bold.}
+  \label{fig:no-seasonality-cor-map}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-maps-diff.png}
+  \caption{Lag correlation (all
+      months) of Ni\~no-3.4 with surface temperature
+      \textbf{tendencies}. White and black dots indicate statistical
+      significance at the 5\% and 1\% levels, respectively. The
+      area-weighted global mean of the correlation is shown in the
+      title, with the lag of maximum value in
+      bold.}
+  \label{fig:no-seasonality-cor-map-diff}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-with-seasonality-2-lines-detrended.pdf}
+  \caption{Month-dependent lag correlations of detrended Ni\~no-3.4 with (a)
+    detrended global mean surface temperature (GMST) and (b) detrended
+    tropical mean surface temperature (TMST). The x-axis shows the
+    target month (base month plus lag), and each line corresponds to a
+    different base month (June--May) and spans lags of 0–16
+    months. Open and filled dots indicate statistical significance at
+    the 5\% and 1\% levels, respectively. Vertical dotted lines mark
+    the target months December--February.}
+  \label{fig:with-seasonality-detrended}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/lag-corr-with-ave-seasonality-mini.pdf}
+  \caption{Lag correlations (all months) and
+      averages of month-dependent lag correlations of Ni\~no-3.4 with
+      (a) global mean surface temperature (GMST) and (b) tropical mean
+      surface temperature (TMST). Dark (light) colors show detrended
+      (undetrended) results.}
+  \label{fig:pooled-vs-ave}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/zonal-mean-composite-window-nodetrend.pdf}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/mean-tropics-composite-window-nodetrend.pdf}
+  \caption{As in Figure \ref{fig:composite} but without detrending.}
+  \label{fig:composite-nodetrend}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/basin-mean-tropics-composite-window-nodetrend.pdf}
+  \caption{As in Figure \ref{fig:basin-composite} but without detrending.}
+  \label{fig:basin-composite-nodetrend}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/warm-composite-window-world-map-nodetrend.png}
+  \noindent \includegraphics[width=\linewidth]{../figures/cool-composite-window-world-map-nodetrend.png}
+  \caption{As in Figure \ref{fig:composite-maps} but without detrending.}
+  \label{fig:composite-maps-nodetrend}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/warm-composite-window-world-map-europe.png}
+  \noindent \includegraphics[width=0.49\linewidth]{../figures/cool-composite-window-world-map-europe.png}
+  \caption{As in Figure \ref{fig:composite-maps} but zoomed in on
+    Europe.  Warm ENSO (left) and cool ENSO (right) composites of
+    detrended surface temperature anomalies for
+    November--April. Shading indicates statistically significant
+    anomalies after BH-FDR control applied to the global map (all six
+    maps per phase together) at the 15\% level.}
+  \label{fig:composite-maps-europe}
+\end{figure}
+
+\begin{figure}
+  \noindent \includegraphics[width=\linewidth]{../figures/asymmetry-hovmoller.pdf}
+  \caption{Asymmetry of the warm and cool ENSO composites,
+      $\theta = \bar{x}_W + \bar{x}_C - 2\bar{x}_N$, of (a) zonal and
+      (b) tropical meridional mean detrended surface temperature
+      anomalies from June (year 0) through September (year +1), where
+      $\bar{x}_W$, $\bar{x}_C$, and $\bar{x}_N$ are the means over the
+      16 warm, 16 cool, and 14 neutral ENSO years; $\theta = 0$ when
+      the warm and cool responses are equal and opposite about the
+      neutral state. White and black dots indicate that $\theta$
+      differs from zero at the 5\% and 1\% levels, respectively, by a
+      two-sided bootstrap test in which warm, cool, and neutral years
+      are resampled with replacement within their own group (10,000
+      resamples).}
+  \label{fig:asymmetry}
+\end{figure}
+
+\end{document}

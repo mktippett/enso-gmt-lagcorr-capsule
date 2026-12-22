@@ -1,0 +1,4 @@
+Share of monthly GMST variance explained by a linear trend
+
+June 1950 - May 1998: 0.53
+June 1979 - May 2026: 0.80

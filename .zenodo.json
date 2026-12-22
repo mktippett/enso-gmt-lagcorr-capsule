@@ -1,0 +1,13 @@
+{
+  "title": "Reproduction capsule: The relation of ENSO with global surface temperature",
+  "upload_type": "software",
+  "description": "Code and input data to reproduce every figure of the article \"The relation of ENSO with global surface temperature\" and its Supporting Information. <code>make all</code> regenerates the figures from the included data; <code>make verify</code> compares them with the committed copies.",
+  "creators": [
+    {"name": "Tippett, Michael K.", "affiliation": "Department of Applied Physics and Applied Mathematics, Columbia University, New York, NY, USA"},
+    {"name": "Becker, Emily J.", "affiliation": "Rosenstiel School of Marine, Atmospheric, and Earth Science, University of Miami, Miami, FL, USA"}
+  ],
+  "keywords": ["ENSO", "global mean surface temperature", "lag correlation", "composites", "reproducibility"],
+  "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "10.1029/2026GL127265"}
+  ]
+}

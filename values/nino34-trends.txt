@@ -1,0 +1,97 @@
+Linear trend by calendar month, June 1979 - May 2026
+r = correlation with year; p = two-sided permutation p-value;
+p_BH = Benjamini-Hochberg adjusted over the 12 months
+
+Nino-3.4
+  month  degC/decade      r       p    p_BH
+  Jun          0.055   0.13  0.3860  0.9314
+  Jul          0.081   0.19  0.2111  0.9314
+  Aug          0.024   0.05  0.7460  0.9314
+  Sep         -0.034  -0.06  0.6998  0.9314
+  Oct          0.009   0.01  0.9314  0.9314
+  Nov          0.021   0.03  0.8545  0.9314
+  Dec         -0.044  -0.05  0.7312  0.9314
+  Jan         -0.058  -0.07  0.6342  0.9314
+  Feb         -0.039  -0.06  0.7059  0.9314
+  Mar          0.014   0.03  0.8583  0.9314
+  Apr          0.067   0.15  0.3229  0.9314
+  May          0.048   0.11  0.4614  0.9314
+
+GMST
+  month  degC/decade      r       p    p_BH
+  Jun          0.182   0.93  0.0001  0.0001
+  Jul          0.188   0.92  0.0001  0.0001
+  Aug          0.197   0.93  0.0001  0.0001
+  Sep          0.209   0.92  0.0001  0.0001
+  Oct          0.226   0.93  0.0001  0.0001
+  Nov          0.226   0.91  0.0001  0.0001
+  Dec          0.191   0.85  0.0001  0.0001
+  Jan          0.192   0.84  0.0001  0.0001
+  Feb          0.187   0.80  0.0001  0.0001
+  Mar          0.215   0.89  0.0001  0.0001
+  Apr          0.204   0.91  0.0001  0.0001
+  May          0.179   0.92  0.0001  0.0001
+
+TMST
+  month  degC/decade      r       p    p_BH
+  Jun          0.159   0.81  0.0001  0.0001
+  Jul          0.163   0.83  0.0001  0.0001
+  Aug          0.165   0.83  0.0001  0.0001
+  Sep          0.165   0.83  0.0001  0.0001
+  Oct          0.165   0.80  0.0001  0.0001
+  Nov          0.156   0.74  0.0001  0.0001
+  Dec          0.155   0.73  0.0001  0.0001
+  Jan          0.151   0.69  0.0001  0.0001
+  Feb          0.149   0.65  0.0001  0.0001
+  Mar          0.155   0.73  0.0001  0.0001
+  Apr          0.159   0.76  0.0001  0.0001
+  May          0.151   0.78  0.0001  0.0001
+
+Correlation of Nino-3.4 (base month) with temperature (target month),
+not detrended, as the sum of a trend term and a residual term
+
+GMST, target month Jan
+  base        r   trend  residual
+  Jun      0.43   +0.11     +0.32
+  Jul      0.48   +0.16     +0.32
+  Aug      0.37   +0.04     +0.33
+  Sep      0.30   -0.05     +0.35
+  Oct      0.37   +0.01     +0.35
+  Nov      0.38   +0.02     +0.36
+  Dec      0.31   -0.04     +0.36
+  Jan      0.28   -0.06     +0.34
+
+GMST, target month Feb
+  base        r   trend  residual
+  Jun      0.39   +0.10     +0.29
+  Jul      0.43   +0.15     +0.28
+  Aug      0.33   +0.04     +0.30
+  Sep      0.28   -0.05     +0.32
+  Oct      0.36   +0.01     +0.35
+  Nov      0.36   +0.02     +0.34
+  Dec      0.30   -0.04     +0.35
+  Jan      0.29   -0.06     +0.35
+  Feb      0.33   -0.05     +0.37
+
+TMST, target month Jan
+  base        r   trend  residual
+  Jun      0.58   +0.09     +0.49
+  Jul      0.67   +0.13     +0.54
+  Aug      0.62   +0.03     +0.59
+  Sep      0.59   -0.04     +0.63
+  Oct      0.62   +0.01     +0.61
+  Nov      0.61   +0.02     +0.59
+  Dec      0.55   -0.04     +0.59
+  Jan      0.54   -0.05     +0.59
+
+TMST, target month Feb
+  base        r   trend  residual
+  Jun      0.61   +0.09     +0.53
+  Jul      0.70   +0.12     +0.58
+  Aug      0.65   +0.03     +0.62
+  Sep      0.62   -0.04     +0.65
+  Oct      0.65   +0.01     +0.65
+  Nov      0.66   +0.02     +0.64
+  Dec      0.60   -0.03     +0.63
+  Jan      0.58   -0.05     +0.62
+  Feb      0.58   -0.04     +0.62

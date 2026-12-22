@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the article it accompanies.
+title: "Reproduction capsule: The relation of ENSO with global surface temperature"
+type: software
+authors:
+  - family-names: Tippett
+    given-names: Michael K.
+    affiliation: Department of Applied Physics and Applied Mathematics, Columbia University, New York, NY, USA
+  - family-names: Becker
+    given-names: Emily J.
+    affiliation: Rosenstiel School of Marine, Atmospheric, and Earth Science, University of Miami, Miami, FL, USA
+repository-code: "https://github.com/mktippett/enso-gmt-lagcorr-capsule"
+abstract: >-
+  Code and input data to reproduce every figure of the article "The relation of
+  ENSO with global surface temperature" and its Supporting Information.
+keywords:
+  - ENSO
+  - global mean surface temperature
+  - lag correlation
+  - composites
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "The relation of ENSO with global surface temperature"
+  authors:
+    - family-names: Tippett
+      given-names: Michael K.
+    - family-names: Becker
+      given-names: Emily J.
+  journal: "Geophysical Research Letters"
+  status: in-press
+  doi: "10.1029/2026GL127265"

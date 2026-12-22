@@ -1,0 +1,32 @@
+# Environment for the reproduction capsule: analysis, notebook build, and
+# `make verify`. Versions are those that generated the committed outputs; build
+# strings are left open so the file resolves on macOS and Linux.
+#
+#   conda env create -f environment.yml
+#   conda activate enso-gmt-lagcorr-capsule
+name: enso-gmt-lagcorr-capsule
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.3
+  - numpy=2.2.4
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - xarray=2025.3.1
+  - bottleneck=1.4.2
+  - numbagg=0.9.0
+  - flox=0.10.1
+  - netcdf4=1.7.2
+  - matplotlib-base=3.10.1
+  - cartopy=0.24.0
+  - proj=9.6.0
+  - geos=3.13.1
+  - freetype=2.13.3
+  # notebooks
+  - jupytext=1.19.3
+  - nbclient=0.10.2
+  - nbformat=5.10.4
+  - ipykernel=6.29.5
+  # PDF rendering in `make verify`
+  - poppler
+  - make
